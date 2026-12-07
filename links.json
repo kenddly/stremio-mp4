@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Night of the Living Dead",
+    "imdb": "tt0063350",
+    "year": 1968,
+    "genres": [
+      "Horror"
+    ],
+    "description": "George A. Romero's zombie classic. Public domain, hosted by the Internet Archive.",
+    "streams": [
+      {
+        "label": "1080p",
+        "url": "https://s9.gelsistirire.top/d/ying3zkmsk3rtzj5d7wr5h66i5wasuqpcd4le56fnxgliavboga22lsm3wmorrpxes4s242z/Evil%20Dead%20Burn%202026%201080p%20AMZN%20WEB%20TRDUAL.mp4",
+        "note": "1.7 GB, index at the end of the file (not faststart)"
+      },
+      {
+        "label": "480p",
+        "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead_DVD9.mp4",
+        "note": "570 MB, faststart"
+      }
+    ]
+  },
+  {
+    "name": "Big Buck Bunny",
+    "slug": "big-buck-bunny",
+    "year": 2008,
+    "genres": [
+      "Animation",
+      "Short"
+    ],
+    "poster": "https://archive.org/services/img/BigBuckBunny_124",
+    "description": "Blender Foundation open movie (CC BY 3.0). No IMDb ID here, so this addon serves the details page itself.",
+    "streams": [
+      {
+        "label": "720p",
+        "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+        "note": "59 MB, faststart"
+      }
+    ]
+  }
+]

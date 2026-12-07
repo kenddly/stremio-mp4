@@ -1,0 +1,19 @@
+{
+  "name": "stremio-mp4-links",
+  "version": "1.0.0",
+  "description": "Stremio addon that serves a catalog of direct MP4 links from links.json, locally or from GitHub Pages",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js",
+    "build": "node build-static.js dist",
+    "preview": "npx --yes http-server dist -p 8080 --cors -c-1",
+    "check": "node check-link.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "license": "MIT"
+}
